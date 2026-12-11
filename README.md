@@ -1,3 +1,76 @@
+[English](#english) | [中文](#中文)
+
+---
+
+## English
+
+# Exploring AI Chip Directions and Research Ideas
+
+A Codex Skill that acts as a conversation partner for beginners in the AI chip direction: it first learns about your background and goals, then helps you get to know the field, try lightweight hands-on exercises, or explore around a research idea. It defaults to undergraduate students in mainland China, and can be switched to another industry using materials you provide.
+
+**Status: first draft.** So far there are only AI-simulated conversations; it has not yet been test-loaded in Codex, and no real users have tried it. See [STATUS.md](STATUS.md).
+
+## What It Can Do
+
+- **Get to know the field**: start with a concise overview, then go step by step according to your interests, foundation, time and equipment.
+- **Try the field**: small tasks in Chinese that need no purchased hardware — an ordinary computer or pen and paper is enough — while identifying which kind of work you enjoy; if you don't want calculation problems, switch to reading job descriptions or spoken-language comparisons, and stop whenever you say stop.
+- **Explore research ideas**: with no idea yet, get a small number of candidates matched to your conditions; with an existing idea, narrow it down along your own wording, look up related research, design an initial validation, and organize it into a card you can keep checking.
+- **Switch industries**: provide files, web pages or paper links, or let it look up materials when tools are available; it will first state what it actually read.
+
+## Installation
+
+This project primarily targets Codex; other agents have not been verified. The steps below **have not been tested in the target environment**:
+
+1. Copy the whole `skills/ai-chip-explorer` folder (including `SKILL.md` and `references/`) into the Codex user-level skills directory: `%USERPROFILE%\.codex\skills\ai-chip-explorer` on Windows, `~/.codex/skills/ai-chip-explorer` on macOS/Linux; if `CODEX_HOME` is set, use the `skills` folder under it.
+2. If a skill with the same name already exists in the target directory, compare the contents first — do not overwrite directly.
+3. Reopen a Codex session, type `$ai-chip-explorer` and describe what you need.
+
+Keep your continued-learning notes outside the Skill folder, so they are not lost when the Skill is updated or reinstalled over.
+
+## Starter Prompts
+
+```text
+$ai-chip-explorer 我是电子信息专业大一，对 AI 芯片感兴趣，但不清楚有哪些方向。请先帮我了解，再设计一个轻量体验。
+```
+
+```text
+$ai-chip-explorer 我关注矩阵计算的数据搬运，有一个初步想法：……请先了解我的基础和条件，再帮我分析它。
+```
+
+```text
+$ai-chip-explorer 我想探索机器人领域，附件和链接是我准备的资料。请说明实际读到的内容，并帮我梳理方向。
+```
+
+## Limitations
+
+- The output is exploration advice, not employment forecasts, aptitude assessment, or proof of research novelty.
+- Employment information goes stale: check the job's location and posting date; one company's hiring page does not represent the whole industry.
+- Literature search coverage is limited: finding no result does not mean nobody has studied it, and publication cannot be guaranteed.
+- The [cases](cases/README.md) are all AI simulations: AI plays the user, the assistant and the evaluator; the Skill was not loaded in Codex and no real users took part. Sessions that did load the Skill were all rated "partially passed" overall, which says nothing about stability or real-world effect.
+
+## Cases
+
+[cases/README.md](cases/README.md) lists 11 typical "pain point → response" cases in a table, each row linking to the full conversation; below it, all test batches are listed by date.
+
+## Directory
+
+| Path | Contents |
+|---|---|
+| [skills/ai-chip-explorer/](skills/ai-chip-explorer/SKILL.md) | The Skill itself: the main file and the `references/` materials |
+| [cases/](cases/README.md) | Simulated conversation records and the case index |
+| [evaluation/](evaluation/README.md) | Rubrics, role settings, search-record templates, real trial-run materials and summary scripts |
+| [STATUS.md](STATUS.md) | Current status and to-dos |
+| [MAINTENANCE-LOG.md](MAINTENANCE-LOG.md) | Maintenance changes and retest records by date |
+| [MAINTENANCE-PROMPT.md](MAINTENANCE-PROMPT.md) | The maintenance prompt given to the AI assistant |
+
+## License and Feedback
+
+Under the [MIT License](LICENSE). Before quoting or reusing content from external projects, check the corresponding license. When you find a problem, note the problem, your environment and the reproduction steps, and submit it through this repository's Issues.
+
+---
+
+## 中文
+
 # AI 芯片方向探索与科研构思
 
 一个 Codex Skill，给 AI 芯片方向的初学者当对话伙伴：先了解你的背景和目标，再帮你认识方向、做轻量体验，或围绕科研 idea 展开探索。默认面向中国大陆大学生，也可以换成你提供资料的其他行业。
