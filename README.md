@@ -1,5 +1,7 @@
 [English](#english) | [中文](#中文)
 
+![Agent Skill](https://img.shields.io/badge/Agent_Skill-111111?style=flat-square) ![License: MIT](https://img.shields.io/badge/License:_MIT-555555?style=flat-square)
+
 ---
 
 ## English
@@ -9,6 +11,16 @@
 A Codex Skill that acts as a conversation partner for beginners in the AI chip direction: it first learns about your background and goals, then helps you get to know the field, try lightweight hands-on exercises, or explore around a research idea. It defaults to undergraduate students in mainland China, and can be switched to another industry using materials you provide.
 
 **Status: first draft.** So far there are only AI-simulated conversations; it has not yet been test-loaded in Codex, and no real users have tried it. See [STATUS.md](STATUS.md).
+
+**Contents**
+
+- [What It Can Do](#what-it-can-do)
+- [Installation](#installation)
+- [Starter Prompts](#starter-prompts)
+- [Limitations](#limitations)
+- [Cases](#cases)
+- [Directory](#directory)
+- [License and Feedback](#license-and-feedback)
 
 ## What It Can Do
 
@@ -76,6 +88,16 @@ Under the [MIT License](LICENSE). Before quoting or reusing content from externa
 一个 Codex Skill，给 AI 芯片方向的初学者当对话伙伴：先了解你的背景和目标，再帮你认识方向、做轻量体验，或围绕科研 idea 展开探索。默认面向中国大陆大学生，也可以换成你提供资料的其他行业。
 
 **状态：第一版草稿。** 目前只有 AI 模拟对话，尚未在 Codex 中实测加载，也没有真实用户试用。详见 [STATUS.md](STATUS.md)。
+
+**目录**
+
+- [能做什么](#能做什么)
+- [安装](#安装)
+- [起手提示词](#起手提示词)
+- [局限](#局限)
+- [案例](#案例)
+- [目录](#目录)
+- [许可与反馈](#许可与反馈)
 
 ## 能做什么
 
