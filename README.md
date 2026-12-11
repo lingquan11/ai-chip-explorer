@@ -42,15 +42,15 @@ Keep your continued-learning notes outside the Skill folder, so they are not los
 ## Starter Prompts
 
 ```text
-$ai-chip-explorer 我是电子信息专业大一，对 AI 芯片感兴趣，但不清楚有哪些方向。请先帮我了解，再设计一个轻量体验。
+$ai-chip-explorer I am a first-year Electronic Information student interested in AI chips, but I do not know what directions exist. Please help me understand the field first, then design a lightweight hands-on experience.
 ```
 
 ```text
-$ai-chip-explorer 我关注矩阵计算的数据搬运，有一个初步想法：……请先了解我的基础和条件，再帮我分析它。
+$ai-chip-explorer I am focused on data movement in matrix computation and have a rough idea: ... Please first learn about my background and constraints, then help me analyze it.
 ```
 
 ```text
-$ai-chip-explorer 我想探索机器人领域，附件和链接是我准备的资料。请说明实际读到的内容，并帮我梳理方向。
+$ai-chip-explorer I want to explore the robotics field; the attachments and links are materials I prepared. Please state what you actually read, and help me map out the directions.
 ```
 
 ## Limitations
