@@ -1,6 +1,6 @@
 ---
 name: ai-chip-explorer
-description: Guide students exploring AI chip research and career directions or developing research ideas, with adaptive conversation, evidence checking, and small hands-on experiences. Can use user-provided knowledge for another field when explicitly requested.
+description: Guide beginners exploring AI chip subfields, career paths, and early research ideas through step-by-step Q&A, short zero-hardware exercises, and source-checked literature or job-posting lookups. Use when a student asks for an overview of AI hardware tracks, wants a low-friction way to try chip-related work, or wants help scoping or refining a research idea; also adapts to another field when the user supplies source materials.
 ---
 
 # AI 芯片方向探索与科研构思

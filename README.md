@@ -6,15 +6,15 @@
 
 ## English
 
-# Exploring AI Chip Directions and Research Ideas
+# Exploring AI Chip Subfields and Research Ideas
 
-A Codex Skill that acts as a conversation partner for beginners in the AI chip direction: it first learns about your background and goals, then helps you get to know the field, try lightweight hands-on exercises, or explore around a research idea. It defaults to undergraduate students in mainland China, and can be switched to another industry using materials you provide.
+A Codex skill for beginners curious about AI hardware. It asks about your background and constraints first, then helps you map out AI chip subfields, try short hands-on exercises, or shape an early research idea. Its default academic and job-market context assumes undergraduates in mainland China, and you can point it at another field by supplying your own reading materials.
 
-**Status: first draft.** So far there are only AI-simulated conversations; it has not yet been test-loaded in Codex, and no real users have tried it. See [STATUS.md](STATUS.md).
+**Status: first draft.** Evaluation so far consists only of AI-simulated transcripts; the skill has not yet been loaded or tested in a live Codex session, and no real students have tried it. See [STATUS.md](STATUS.md).
 
 **Contents**
 
-- [What It Can Do](#what-it-can-do)
+- [What It Does](#what-it-does)
 - [Installation](#installation)
 - [Starter Prompts](#starter-prompts)
 - [Limitations](#limitations)
@@ -22,62 +22,62 @@ A Codex Skill that acts as a conversation partner for beginners in the AI chip d
 - [Directory](#directory)
 - [License and Feedback](#license-and-feedback)
 
-## What It Can Do
+## What It Does
 
-- **Get to know the field**: start with a concise overview, then go step by step according to your interests, foundation, time and equipment.
-- **Try the field**: small tasks in Chinese that need no purchased hardware — an ordinary computer or pen and paper is enough — while identifying which kind of work you enjoy; if you don't want calculation problems, switch to reading job descriptions or spoken-language comparisons, and stop whenever you say stop.
-- **Explore research ideas**: with no idea yet, get a small number of candidates matched to your conditions; with an existing idea, narrow it down along your own wording, look up related research, design an initial validation, and organize it into a card you can keep checking.
-- **Switch industries**: provide files, web pages or paper links, or let it look up materials when tools are available; it will first state what it actually read.
+- **Map the field**: starts with a brief overview of AI chip subfields, then narrows down step by step based on your interests, prior coursework, available time, and computing setup.
+- **Try zero-hardware mini-tasks**: offers short exercises in Chinese that run on an ordinary laptop or pen and paper—no dev boards to buy—so you can see what kind of day-to-day work you actually enjoy. If you don't feel like doing hand calculations, you can compare real job postings or plain-language role summaries instead, and stop whenever you want.
+- **Shape research ideas**: if you don't have an idea yet, suggests a few scoped candidates fitted to your constraints; if you already have one, refines it in your own words without hijacking your topic, checks related papers, sketches an initial validation check, and organizes everything into an idea card you can keep verifying.
+- **Adapt to other fields**: accepts files, web pages, or paper links you provide (or searches online when tools are enabled), stating what it actually read before mapping out subfields.
 
 ## Installation
 
-This project primarily targets Codex; other agents have not been verified. The steps below **have not been tested in the target environment**:
+This skill targets Codex; other agents have not been tested. The steps below **have not yet been verified in a live Codex session**:
 
-1. Copy the whole `skills/ai-chip-explorer` folder (including `SKILL.md` and `references/`) into the Codex user-level skills directory: `%USERPROFILE%\.codex\skills\ai-chip-explorer` on Windows, `~/.codex/skills/ai-chip-explorer` on macOS/Linux; if `CODEX_HOME` is set, use the `skills` folder under it.
-2. If a skill with the same name already exists in the target directory, compare the contents first — do not overwrite directly.
-3. Reopen a Codex session, type `$ai-chip-explorer` and describe what you need.
+1. Copy the entire `skills/ai-chip-explorer` folder (including `SKILL.md` and `references/`) into your Codex user skills directory: `%USERPROFILE%\.codex\skills\ai-chip-explorer` on Windows, or `~/.codex/skills/ai-chip-explorer` on macOS/Linux (if `CODEX_HOME` is set, use `$CODEX_HOME/skills/ai-chip-explorer`).
+2. If a skill with the same name already exists there, compare the files before overwriting it.
+3. Open a fresh Codex session, type `$ai-chip-explorer`, and describe what you want to explore.
 
-Keep your continued-learning notes outside the Skill folder, so they are not lost when the Skill is updated or reinstalled over.
+Save your session continuation notes outside the skill folder so an update or reinstall does not overwrite them.
 
 ## Starter Prompts
 
 ```text
-$ai-chip-explorer I am a first-year Electronic Information student interested in AI chips, but I do not know what directions exist. Please help me understand the field first, then design a lightweight hands-on experience.
+$ai-chip-explorer I'm a first-year Electronic Information student interested in AI chips, and I'm not sure what subfields exist. Could you give me an overview first and walk me through a short hands-on exercise?
 ```
 
 ```text
-$ai-chip-explorer I am focused on data movement in matrix computation and have a rough idea: ... Please first learn about my background and constraints, then help me analyze it.
+$ai-chip-explorer I'm looking into data movement in matrix multiplication and have a rough idea: ... Ask me about my background and constraints first, then help me analyze it.
 ```
 
 ```text
-$ai-chip-explorer I want to explore the robotics field; the attachments and links are materials I prepared. Please state what you actually read, and help me map out the directions.
+$ai-chip-explorer I want to explore robotics using the attached files and links. First tell me what you were actually able to read, then help me map out the main subfields.
 ```
 
 ## Limitations
 
-- The output is exploration advice, not employment forecasts, aptitude assessment, or proof of research novelty.
-- Employment information goes stale: check the job's location and posting date; one company's hiring page does not represent the whole industry.
-- Literature search coverage is limited: finding no result does not mean nobody has studied it, and publication cannot be guaranteed.
-- The [cases](cases/README.md) are all AI simulations: AI plays the user, the assistant and the evaluator; the Skill was not loaded in Codex and no real users took part. Sessions that did load the Skill were all rated "partially passed" overall, which says nothing about stability or real-world effect.
+- Outputs are exploratory guidance, not job-market forecasts, aptitude tests, or proof that a research idea is novel.
+- Job-posting information goes stale quickly: always check a listing's location and posting date, and remember that one company's careers page does not represent the whole industry.
+- Literature searches have partial coverage: finding no matching papers does not prove a problem is unexplored, and nothing here guarantees publication.
+- Every transcript in [cases/](cases/README.md) is an AI simulation where AI agents played the student, the assistant, and the evaluator—without loading the skill inside Codex and with zero real users. Runs supplied with `SKILL.md` all scored `"partial"` overall (none achieved a full `"pass"`), so these simulations say nothing about reliability or real-world usefulness.
 
 ## Cases
 
-[cases/README.md](cases/README.md) lists 11 typical "pain point → response" cases in a table, each row linking to the full conversation; below it, all test batches are listed by date.
+[cases/README.md](cases/README.md) indexes 11 representative "friction point → response" transcripts alongside all 12 dated simulation batches.
 
 ## Directory
 
 | Path | Contents |
 |---|---|
-| [skills/ai-chip-explorer/](skills/ai-chip-explorer/SKILL.md) | The Skill itself: the main file and the `references/` materials |
-| [cases/](cases/README.md) | Simulated conversation records and the case index |
-| [evaluation/](evaluation/README.md) | Rubrics, role settings, search-record templates, real trial-run materials and summary scripts |
-| [STATUS.md](STATUS.md) | Current status and to-dos |
-| [MAINTENANCE-LOG.md](MAINTENANCE-LOG.md) | Maintenance changes and retest records by date |
-| [MAINTENANCE-PROMPT.md](MAINTENANCE-PROMPT.md) | The maintenance prompt given to the AI assistant |
+| [skills/ai-chip-explorer/](skills/ai-chip-explorer/SKILL.md) | Skill definition (`SKILL.md`) and reference guides (`references/`) |
+| [cases/](cases/README.md) | Simulated transcripts and case index |
+| [evaluation/](evaluation/README.md) | Rubrics, personas, retrieval-log templates, real-user trial protocol, and summary scripts |
+| [STATUS.md](STATUS.md) | Current verification status and open to-dos |
+| [MAINTENANCE-LOG.md](MAINTENANCE-LOG.md) | Dated maintenance changelog and retest records |
+| [MAINTENANCE-PROMPT.md](MAINTENANCE-PROMPT.md) | Maintenance prompt used with the repository's AI assistant |
 
 ## License and Feedback
 
-Under the [MIT License](LICENSE). Before quoting or reusing content from external projects, check the corresponding license. When you find a problem, note the problem, your environment and the reproduction steps, and submit it through this repository's Issues.
+Released under the [MIT License](LICENSE). Check upstream licenses before quoting or reusing content from external sources. If you run into a problem, please open an Issue in this repository with what went wrong, your environment, and steps to reproduce it.
 
 ---
 
